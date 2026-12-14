@@ -3,7 +3,7 @@ import 'dart:typed_data';
 import 'dart:ui' as ui;
 
 import 'package:file_picker/file_picker.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:pasteboard/pasteboard.dart';
 import 'package:qr_creator/qr_types.dart';
 import 'package:qr_creator/widgets/qr_button.dart';
@@ -306,7 +306,7 @@ class _MainPageState extends State<MainPage> {
 
   void _saveFile(Uint8List bytes, String extension) async {
     final timestamp = DateTime.now().millisecondsSinceEpoch;
-    await FilePicker.platform.saveFile(
+    await FilePicker.saveFile(
       dialogTitle: 'Select output file',
       fileName: 'qr_$timestamp.$extension',
       bytes: bytes,

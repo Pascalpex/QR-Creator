@@ -1,19 +1,19 @@
 name: qr_creator
 description: "Application for creating qr codes"
 publish_to: 'none'
-version: 0.1.0
+version: 0.1.1
 
 environment:
-  sdk: ^3.11.4
+  sdk: ^3.14.3
 
 dependencies:
-  file_picker: ^10.3.10
+  file_picker: ^13.6.3
   flutter:
     sdk: flutter
-  pasteboard: ^0.5.0
+  pasteboard: ^0.6.2
   qr_flutter: ^4.1.0
-  share_plus: ^12.0.1
-
+  share_plus: ^13.3.1
+  material_ui: ^1.13.0
 dev_dependencies:
   flutter_test:
     sdk: flutter
